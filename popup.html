@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TER Form Automator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>TER Form Automator</h1>
+    
+    <div class="form-group">
+      <label for="defaultAnswer">Default Answer:</label>
+      <select id="defaultAnswer">
+        <option value="0">Strongly Agree</option>
+        <option value="1">Agree</option>
+        <option value="2">Neutral</option>
+        <option value="3">Disagree</option>
+        <option value="4">Strongly Disagree</option>
+      </select>
+    </div>
+    
+    <button id="fillForm">Fill TER Form</button>
+    <div id="status"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
